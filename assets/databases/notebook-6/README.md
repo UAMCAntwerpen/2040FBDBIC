@@ -1,6 +1,6 @@
 # Input files for notebook 6 (molecular docking)
 
-Everything in this folder is read by `Notebook-6-molecular-docking.ipynb`, so that the notebook
+Everything in this folder is read by `Notebook-6-Molecular-docking.ipynb`, so that the notebook
 runs without an internet connection (as on the CalcUA compute nodes).
 
 | File | What it is |
